@@ -1,0 +1,490 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Remya M A - Learning & Talent Development Professional</title>
+  
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Google Fonts for Executive Typography -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <style>
+    body {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+    }
+    .active-nav {
+      color: #2563eb !important;
+      border-bottom: 2px solid #2563eb;
+    }
+    .hidden-view { display: none !important; }
+  </style>
+</head>
+<body class="bg-slate-50 text-slate-900 selection:bg-blue-100 antialiased">
+
+  <!-- ========================================== -->
+  <!-- EXECUTIVE NAVIGATION                       -->
+  <!-- ========================================== -->
+  <header class="bg-white/90 backdrop-blur-md border-b border-slate-200 sticky top-0 z-50 w-full">
+    <div class="max-w-6xl mx-auto px-6 py-4 flex justify-between items-center">
+      <div class="flex items-center gap-3 cursor-pointer" onclick="switchTab('home')">
+        <div class="w-9 h-9 bg-blue-600 rounded-xl flex items-center justify-center text-white font-black tracking-tighter">RM</div>
+        <div>
+          <span class="font-bold tracking-tight text-slate-900 block leading-none mb-0.5 text-base">Remya M A</span>
+          <span class="text-[10px] uppercase tracking-wider text-slate-400 font-extrabold">Learning Manager</span>
+        </div>
+      </div>
+      
+      <!-- Tab Control Links -->
+      <nav class="flex gap-4 md:gap-8 text-xs md:text-sm font-semibold text-slate-500">
+        <button id="nav-home" onclick="switchTab('home')" class="py-1 hover:text-blue-600 transition-colors active-nav">Overview</button>
+        <button id="nav-work" onclick="switchTab('work')" class="py-1 hover:text-blue-600 transition-colors">Featured Work</button>
+        <button id="nav-ai" onclick="switchTab('ai')" class="py-1 hover:text-blue-600 transition-colors">AI Innovation</button>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ========================================== -->
+  <!-- TAB VIEW 1: HOME / LANDING PAGE            -->
+  <!-- ========================================== -->
+  <div id="view-home" class="w-full block">
+    <!-- Hero Strategy Grid -->
+    <section class="max-w-6xl mx-auto px-6 pt-16 pb-20 w-full block">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center w-full">
+        
+        <!-- Text Value Column -->
+        <div class="lg:col-span-7 order-2 lg:order-1 w-full block">
+          <div class="inline-flex items-center gap-2 px-3 py-1 bg-blue-50 text-blue-700 border border-blue-100 rounded-full text-xs font-bold uppercase tracking-wider mb-6">
+            <svg class="w-3.5 h-3.5 text-blue-600" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/></svg>
+            Learning and Talent Development Professional
+          </div>
+          <h1 class="text-4xl md:text-5xl lg:text-6xl font-extrabold text-slate-900 tracking-tight mb-6 leading-[1.15]">
+            Transforming complex enterprise operations into <span class="text-blue-600">scalable, award-winning</span> learning ecosystems.
+          </h1>
+          <div class="text-slate-600 space-y-4 mb-8 leading-relaxed max-w-2xl text-sm md:text-base">
+            <p>
+              I am a learning and talent development professional with over 12+ years of experience helping organizations build workforce capability through learning strategy, leadership development, and technology enabled learning solutions. Specializing in translating complex technical data, financial processes, and compliance mandates into human-centered learning assets, I bridge the gap between corporate strategy and behavioral change.
+            </p>
+            <p>
+              From driving multimillion-dollar cost reductions in safety programs to engineering award-winning foundational learning systems and building custom AI-powered operational assistants, my work balances rigorous instructional methodology (ADDIE, SAM, Action Mapping) with modern web-based learning architecture (Adobe Experience Manager).
+            </p>
+          </div>
+          <div class="flex flex-wrap gap-4">
+            <button onclick="switchTab('work')" class="bg-blue-600 text-white px-6 py-3.5 rounded-xl font-bold flex items-center gap-2 hover:bg-blue-700 transition-all shadow-xl shadow-blue-600/20 text-sm">
+              Explore Featured Case Studies 
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14M12 5l7 7-7 7"/></svg>
+            </button>
+            <button onclick="toggleContactModal(true)" class="bg-white border border-slate-200 text-slate-700 px-5 py-3.5 rounded-xl font-bold flex items-center gap-2 hover:border-slate-400 transition-all shadow-sm text-sm">
+              <svg class="w-4 h-4 text-blue-600" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
+              Contact Details
+            </button>
+          </div>
+        </div>
+
+        <!-- Crisp High-Fidelity Profile Column -->
+        <div class="lg:col-span-5 order-1 lg:order-2 flex justify-center w-full">
+          <div class="w-72 h-72 md:w-80 md:h-80 rounded-[2.25rem] overflow-hidden bg-slate-100 border border-slate-200 block shadow-inner">
+            <img 
+              src="Remya.png" 
+              alt="Remya M A Profile Photo" 
+              class="w-full h-full object-cover block"
+              onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+            />
+            <div class="hidden w-full h-full flex flex-col items-center justify-center p-6 text-center bg-slate-900 text-slate-400 rounded-[2.25rem]">
+              <span class="text-sm font-bold uppercase tracking-wider text-blue-400 mb-1">Remya M A</span>
+              <span class="text-[10px] text-slate-500">Local asset: "Remya.png"</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Core Capabilities Matrix -->
+    <section class="max-w-6xl mx-auto px-6 py-16 border-t border-slate-200 w-full block">
+      <div class="mb-12">
+        <h2 class="text-sm font-bold text-blue-600 uppercase tracking-widest mb-2">Framework</h2>
+        <h3 class="text-3xl font-bold text-slate-900 tracking-tight">Core Capabilities Matrix</h3>
+      </div>
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8 w-full">
+        <!-- Col 1 -->
+        <div class="bg-white p-8 rounded-3xl border border-slate-200 shadow-sm">
+          <h4 class="text-lg font-bold mb-4 text-blue-600 border-b border-slate-100 pb-3">Strategic Leadership</h4>
+          <ul class="space-y-3 text-sm text-slate-600 font-medium">
+            <li class="flex items-start gap-2"><span>•</span> Learning Architecture (HLO/DLO)</li>
+            <li class="flex items-start gap-2"><span>•</span> Stakeholder & SME Management</li>
+            <li class="flex items-start gap-2"><span>•</span> Global Cross-Functional Collaboration</li>
+            <li class="flex items-start gap-2"><span>•</span> Peer Mentorship & Capability Building</li>
+          </ul>
+        </div>
+        <!-- Col 2 -->
+        <div class="bg-white p-8 rounded-3xl border border-slate-200 shadow-sm">
+          <h4 class="text-lg font-bold mb-4 text-slate-800 border-b border-slate-100 pb-3">Instructional Design</h4>
+          <ul class="space-y-3 text-sm text-slate-600 font-medium">
+            <li class="flex items-start gap-2"><span>•</span> Scenario-Based Learning</li>
+            <li class="flex items-start gap-2"><span>•</span> Scalable Microlesson Frameworks</li>
+            <li class="flex items-start gap-2"><span>•</span> Behavioral & Psychological Safety</li>
+            <li class="flex items-start gap-2"><span>•</span> Blended Curricular Mapping</li>
+          </ul>
+        </div>
+        <!-- Col 3 -->
+        <div class="bg-white p-8 rounded-3xl border border-slate-200 shadow-sm">
+          <h4 class="text-lg font-bold mb-4 text-indigo-600 border-b border-slate-100 pb-3">Technology & AI Innovation</h4>
+          <ul class="space-y-3 text-sm text-slate-600 font-medium">
+            <li class="flex items-start gap-2"><span>•</span> Adobe Experience Manager (AEM)</li>
+            <li class="flex items-start gap-2"><span>•</span> AI Training Agents & Prompt Engineering</li>
+            <li class="flex items-start gap-2"><span>•</span> Articulate Storyline / Rise</li>
+            <li class="flex items-start gap-2"><span>•</span> Microlearning & Performance Support</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Failproof Block Experience Matrix -->
+    <section id="experience" class="max-w-6xl mx-auto px-6 py-16 border-t border-slate-200 w-full block">
+      <div class="mb-12 w-full block">
+        <h2 class="text-sm font-bold text-blue-600 uppercase tracking-widest mb-2">History</h2>
+        <h3 class="text-3xl font-bold text-slate-900 tracking-tight">Experience Matrix</h3>
+      </div>
+      <div class="space-y-6 w-full block">
+        <div class="w-full bg-white p-8 rounded-3xl border border-slate-200 shadow-sm block">
+          <div class="flex flex-col sm:flex-row justify-between items-start gap-2 mb-4 w-full">
+            <div>
+              <h4 class="text-xl font-bold text-slate-900">Manager, Global Talent & Learning</h4>
+              <span class="text-sm font-semibold text-slate-500 block">Walmart Global Tech</span>
+            </div>
+            <span class="text-xs font-bold text-blue-600 bg-blue-50 border border-blue-100 px-3 py-1 rounded-full whitespace-nowrap">March 2020 – Present</span>
+          </div>
+          <p class="text-sm text-slate-600 leading-relaxed max-w-4xl">
+            Directed creative design assets and synchronized multi-department instruction ecosystems across India and US operational tracks, securing top-tier performance recognitions.
+          </p>
+        </div>
+
+        <div class="w-full bg-white p-8 rounded-3xl border border-slate-200 shadow-sm block">
+          <div class="flex flex-col sm:flex-row justify-between items-start gap-2 mb-4 w-full">
+            <div>
+              <h4 class="text-xl font-bold text-slate-900">IT Training Developer</h4>
+              <span class="text-sm font-semibold text-slate-500 block">Marlabs (Client: Merck Group)</span>
+            </div>
+            <span class="text-xs font-bold text-slate-500 bg-slate-100 border border-slate-200 px-3 py-1 rounded-full whitespace-nowrap">August 2018 – February 2020</span>
+          </div>
+          <p class="text-sm text-slate-600 leading-relaxed max-w-4xl">
+            Translated complex technical ERP software architectures (O2C, P2P workflows) into highly engaging interactive software simulations.
+          </p>
+        </div>
+
+        <div class="w-full bg-white p-8 rounded-3xl border border-slate-200 shadow-sm block">
+          <div class="flex flex-col sm:flex-row justify-between items-start gap-2 mb-4 w-full">
+            <div>
+              <h4 class="text-xl font-bold text-slate-900">Assistant Professor, E-Learning (Program Manager)</h4>
+              <span class="text-sm font-semibold text-slate-500 block">Sikkim Manipal University DDE</span>
+            </div>
+            <span class="text-xs font-bold text-slate-500 bg-slate-100 border border-slate-200 px-3 py-1 rounded-full whitespace-nowrap">May 2012 – October 2015</span>
+          </div>
+          <p class="text-sm text-slate-600 leading-relaxed max-w-4xl">
+            Supervised end-to-end curriculum production setups and digital asset delivery lifecycles for thousands of distributed online engineering learners.
+          </p>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <!-- ========================================== -->
+  <!-- TAB VIEW 2: FEATURED WORK (CASE STUDIES)   -->
+  <!-- ========================================== -->
+  <div id="view-work" class="hidden-view w-full block">
+    <section class="max-w-5xl mx-auto px-6 py-16 w-full block">
+      <div class="mb-12">
+        <h2 class="text-sm font-bold text-blue-600 uppercase tracking-widest mb-2">Portfolio Deep Dive</h2>
+        <h3 class="text-4xl font-bold text-slate-900 tracking-tight">Featured Work (The Case Studies)</h3>
+      </div>
+
+      <!-- Case Study 1 -->
+      <div class="bg-white rounded-3xl border border-slate-200 p-8 md:p-10 shadow-sm mb-12 w-full block">
+        <div class="flex flex-wrap items-center justify-between gap-4 mb-6 border-b border-slate-100 pb-6">
+          <div>
+            <span class="text-xs font-bold text-blue-600 uppercase tracking-widest block mb-1">🏆 Case Study 1</span>
+            <h4 class="text-2xl font-bold text-slate-900">Transforming Merchandising Capability & Architecture</h4>
+          </div>
+          <div class="bg-slate-50 px-4 py-2 border border-slate-200 rounded-xl text-right">
+            <div class="text-xs font-bold text-slate-700">Project: <span class="text-blue-600 font-extrabold">OMF</span></div>
+            <div class="text-[11px] text-slate-500 font-medium">Role: Learning Manager</div>
+          </div>
+        </div>
+
+        <div class="space-y-6 text-sm text-slate-700">
+          <div>
+            <span class="font-bold text-slate-900 block mb-1">Target Audience:</span>
+            <p class="text-slate-600">New Merchandising Associates (Replenishment Managers, Planners)</p>
+          </div>
+          <div>
+            <span class="font-bold text-slate-900 block mb-1">Context & Challenge</span>
+            <p class="text-slate-600 leading-relaxed">
+              The organization required a comprehensive, 6-month blended learning ecosystem to onboard new merchandising associates into highly complex operational and financial workflows. The program needed to support ongoing, personalized, self-paced learning while navigating rapid program changes, technical delays, and an immediate corporate migration to a brand-new user experience (UX).
+            </p>
+          </div>
+          <div>
+            <span class="font-bold text-slate-900 block mb-2">Strategic Actions</span>
+            <ul class="space-y-2 pl-4 list-disc text-slate-600">
+              <li><strong class="text-slate-800">Instructional Architecture:</strong> Engineered the end-to-end curriculum architecture by scripting comprehensive Detailed Level Outlines (DLOs) specifically tailored for the Planner and Replenishment Manager roles.</li>
+              <li><strong class="text-slate-800">SME & Workshop Innovation:</strong> Deep-dived into the financial mechanics of the Open to Buy process. Designed and scripted an "Open to Buy" workshop curriculum that earned critical acclaim from the Senior Director.</li>
+              <li><strong class="text-slate-800">UX Consultative Review:</strong> Led a critical audit of legacy training modules to map out design and formatting recommendations, ensuring a seamless, friction-free transition into the company's new digital UX environment.</li>
+              <li><strong class="text-slate-800">Multi-National Collaboration:</strong> Facilitated agile feedback loops and maintained close cross-functional communication between US and India teams to keep assets aligned and on schedule.</li>
+            </ul>
+          </div>
+          <div class="bg-blue-50/50 rounded-2xl border border-blue-100 p-6 mt-4">
+            <span class="font-bold text-blue-950 block mb-2">The Results & Enterprise Impact</span>
+            <p class="text-blue-900 font-medium mb-3">
+              🎉 <strong>Award Recognition:</strong> The OMF program was honored with the prestigious <strong>WMUS People Excellence Award</strong> for outstanding achievement in <em>Identifying and Building Organizational Capabilities</em>.
+            </p>
+            <blockquote class="border-l-4 border-blue-500 pl-4 text-slate-600 italic text-xs leading-relaxed">
+              "Remya was essential to the success of the Replenishment Manager project... Her work received amazing reviews from the SME Sr Director... She has had an opportunity to demonstrate her flexibility throughout the quarter as we navigated through changes and technical delays."
+              <span class="block font-bold text-slate-700 mt-1 not-italic">— Kim Dowdy, Learning Architect</span>
+            </blockquote>
+          </div>
+        </div>
+      </div>
+
+      <!-- Case Study 2 -->
+      <div class="bg-white rounded-3xl border border-slate-200 p-8 md:p-10 shadow-sm mb-12 w-full block">
+        <div class="flex flex-wrap items-center justify-between gap-4 mb-6 border-b border-slate-100 pb-6">
+          <div>
+            <span class="text-xs font-bold text-emerald-600 uppercase tracking-widest block mb-1">🛡️ Case Study 2</span>
+            <h4 class="text-2xl font-bold text-slate-900">Behavioral Architecture: Shifting Safety Culture at Scale</h4>
+          </div>
+          <div class="text-right">
+            <div class="text-xs font-bold text-slate-700">Project: <span class="text-emerald-600 font-extrabold">Sam's Club Behavioral Safety</span></div>
+            <div class="text-[11px] text-slate-500 font-medium">Role: Learning Manager</div>
+          </div>
+        </div>
+
+        <!-- Metric Boxes -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-6">
+          <div class="bg-emerald-50 border border-emerald-100 p-4 rounded-2xl">
+            <div class="text-2xl font-black text-emerald-700">$4.3 Million Saved</div>
+            <div class="text-xs text-emerald-600 font-bold uppercase tracking-wider">Reduction in accident costs</div>
+          </div>
+          <div class="bg-blue-50 border border-blue-100 p-4 rounded-2xl">
+            <div class="text-2xl font-black text-blue-700">91% NPS Score</div>
+            <div class="text-xs text-blue-600 font-bold uppercase tracking-wider">Nationwide Management Cohorts</div>
+          </div>
+        </div>
+
+        <div class="space-y-6 text-sm text-slate-700">
+          <div>
+            <span class="font-bold text-slate-900 block mb-1">Target Audience:</span>
+            <p class="text-slate-600">All Sam’s Club Managers</p>
+          </div>
+          <div>
+            <span class="font-bold text-slate-900 block mb-1">Context & Challenge</span>
+            <p class="text-slate-600 leading-relaxed">
+              Compliance training often falls into the trap of passive "slide-reading," which rarely changes operational behavior. Sam's Club needed a radical training intervention for Club Managers that would shift safety from a boring compliance requirement into deep psychological and behavioral ownership, with the explicit goal of driving down club accident rates.
+            </p>
+          </div>
+          <div>
+            <span class="font-bold text-slate-900 block mb-2">Strategic Actions</span>
+            <ul class="space-y-2 pl-4 list-disc text-slate-600">
+              <li><strong class="text-slate-800">Data-Driven Contextualization:</strong> Collected and synthesized real-world insurance claims data from historical club accidents. Integrated these case studies directly into the learning scripts to destroy the "this could never happen in my club" mindset.</li>
+              <li><strong class="text-slate-800">Interactive Design Over Slides:</strong> Replaced static presentations with active brainstorming frameworks, peer-led reflection periods, and real-world scenarios covering daily operational risks (from heavy equipment usage to physical product placement).</li>
+              <li><strong class="text-slate-800">AEM Deployment:</strong> Authored and delivered instructor lead training using Adobe Experience Manager (AEM).</li>
+            </ul>
+          </div>
+          <div class="bg-slate-50 rounded-2xl p-4 border border-slate-100 italic text-slate-600 text-xs">
+            "Literally absolutely ZERO lowlights. Behavioral and Psychological classes were spot on! ...Using real Claims that have happened in Clubs really allowed us to relate." <span class="block font-bold text-slate-700 not-italic mt-1">— Club Manager Feedback</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Case Study 3 -->
+      <div class="bg-white rounded-3xl border border-slate-200 p-8 md:p-10 shadow-sm w-full block">
+        <div class="flex flex-wrap items-center justify-between gap-4 mb-6 border-b border-slate-100 pb-6">
+          <div>
+            <span class="text-xs font-bold text-indigo-600 uppercase tracking-widest block mb-1">⚡ Case Study 3</span>
+            <h4 class="text-2xl font-bold text-slate-900">Enterprise Scale: Front-End Learning Paths</h4>
+          </div>
+          <div class="text-right">
+            <div class="text-xs font-bold text-slate-700">Project: <span class="text-indigo-600 font-extrabold">Front-End Learning Path</span></div>
+            <div class="text-[11px] text-slate-500 font-medium">Role: Learning Manager</div>
+          </div>
+        </div>
+
+        <div class="bg-indigo-50 border border-indigo-100 p-4 rounded-2xl mb-6">
+          <div class="text-2xl font-black text-indigo-800">220+ Microlesson Modules</div>
+          <div class="text-xs text-indigo-600 font-bold uppercase tracking-wider">Mapped, Scripted, and Launched Framework</div>
+        </div>
+
+        <div class="space-y-6 text-sm text-slate-700">
+          <div>
+            <span class="font-bold text-slate-900 block mb-1">Target Audience:</span>
+            <p class="text-slate-600">All Enterprise Front-End Associates</p>
+          </div>
+          <div>
+            <span class="font-bold text-slate-900 block mb-1">Context & Challenge</span>
+            <p class="text-slate-600 leading-relaxed">
+              Front-line operations in a high-volume warehouse club environment require rapid, bite-sized onboarding to minimize time-to-productivity without overwhelming the learner. The goal of this ongoing initiative was to establish absolute role clarity and operational consistency across multiple front-end roles through highly targeted, self-guided paths.
+            </p>
+          </div>
+          <div>
+            <span class="font-bold text-slate-900 block mb-2">Strategic Actions</span>
+            <ul class="space-y-2 pl-4 list-disc text-slate-600">
+              <li><strong class="text-slate-800">Massive Scale Architecture:</strong> Led the comprehensive curriculum mapping, structural DLO creation, and content development for more than 220 unique microlesson modules.</li>
+              <li><strong class="text-slate-800">Role-Specific Component Mapping:</strong> Dissected complex front-line workflows into highly localized, self-guided lessons customized specifically for both universal front-end competencies and unique role requirements.</li>
+              <li><strong class="text-slate-800">AEM Digital Deployment:</strong> Scripted and structured all 220+ modules directly within Adobe Experience Manager (AEM) to support fluid, responsive, on-the-floor mobile and desktop learning.</li>
+            </ul>
+          </div>
+          <div class="border-t border-slate-100 pt-4">
+            <span class="font-bold text-slate-900 block mb-1">The Business Value</span>
+            <ul class="space-y-1 list-none text-slate-600 pl-1">
+              <li>✓ Standardized onboarding protocols across the entire enterprise front-end footprint.</li>
+              <li>✓ Drastically improved role clarity and operational consistency for front-line associates.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <!-- ========================================== -->
+  <!-- TAB VIEW 3: AI INNOVATION & LEADERSHIP     -->
+  <!-- ========================================== -->
+  <div id="view-ai" class="hidden-view w-full block">
+    <section class="max-w-5xl mx-auto px-6 py-16 w-full block">
+      <div class="mb-12">
+        <h2 class="text-sm font-bold text-blue-600 uppercase tracking-widest mb-2">Next-Gen Delivery</h2>
+        <h3 class="text-4xl font-bold text-slate-900 tracking-tight">AI Product Innovation & Leadership</h3>
+      </div>
+
+      <!-- RADAR Feature Card -->
+      <div class="bg-slate-900 text-white rounded-3xl p-8 md:p-10 shadow-xl mb-8 w-full block">
+        <div class="flex items-center gap-2 mb-4">
+          <div class="px-3 py-1 bg-rose-500/20 text-rose-400 border border-rose-500/30 rounded-full text-xs font-bold uppercase tracking-widest">
+            🧠 Core AI Product Feature
+          </div>
+        </div>
+        <h4 class="text-3xl font-black text-white tracking-tight mb-2">RADAR: AI-Powered Operational Leadership Assistant</h4>
+        <p class="text-slate-400 text-sm mb-6 max-w-2xl font-medium">
+          Program Ecosystem: Developed as a critical component of the <strong class="text-white">Sam's Club License2Operate for Club Managers</strong> curriculum.
+        </p>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-8 border-t border-slate-800 pt-6 text-sm text-slate-300">
+          <div>
+            <span class="font-bold text-white block mb-2">The Solution</span>
+            <p class="leading-relaxed">
+              Developed RADAR, a custom, AI-powered operational leadership training agent engineered specifically to support Sam's Club Club Managers on the floor.
+            </p>
+          </div>
+          <div>
+            <span class="font-bold text-rose-400 block mb-2">Core Capabilities Developed</span>
+            <ul class="space-y-2 list-disc pl-4 text-slate-300">
+              <li>Architected conversational and instructional parameters for real-time, just-in-time training support.</li>
+              <li>Actively assists Club Managers with live club inspections, real-time associate coaching frameworks, psychological safety application, and metrics-driven performance execution.</li>
+            </ul>
+          </div>
+        </div>
+        <div class="bg-slate-800/60 border border-slate-800 rounded-2xl p-5 mt-6 text-center text-xs text-rose-300 font-bold">
+          🚀 Impact: Shifted leadership development away from classroom theory into dynamic, AI-supported operational practice, giving managers an active coach right in the palm of their hand.
+        </div>
+      </div>
+
+      <!-- Peer Mentorship & Culture Row Grid -->
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6 w-full block">
+        <!-- Card 1 -->
+        <div class="bg-white border border-slate-200 p-8 rounded-3xl shadow-sm">
+          <div class="text-blue-600 mb-4">
+            <svg class="w-8 h-8" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 4.354a4 4 0 110 5.292M15 21H3v-1a6 6 0 0112 0v1zm0 0h6v-1a6 6 0 00-9-5.197M13 7a4 4 0 11-8 0 4 4 0 018 0z"/></svg>
+          </div>
+          <h4 class="text-xl font-bold text-slate-900 mb-2">🤝 Peer Mentorship & Talent Onboarding</h4>
+          <p class="text-xs text-slate-500 font-bold uppercase tracking-wider mb-3">The Action: Acted as a senior peer coach</p>
+          <p class="text-sm text-slate-600 leading-relaxed">
+            <strong class="text-slate-800">The Process:</strong> Led reviews of their High-Level Outlines (HLOs) and personally mentored them through the architectural process of building a Detailed Level Outline (DLO)—educating them on instructional design mechanics, formatting frameworks, and outcome-oriented scripting standards.
+          </p>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="bg-white border border-slate-200 p-8 rounded-3xl shadow-sm">
+          <div class="text-indigo-600 mb-4">
+            <svg class="w-8 h-8" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M11 5.882V19.24a1.76 1.76 0 01-3.417.592l-2.147-6.15M18 13a3 3 0 100-6M5.436 13.683A4.001 4.001 0 017 6h1.832c4.1 0 7.625-1.234 9.168-3v14c-1.543-1.766-5.067-3-9.168-3H7a3.988 3.988 0 01-1.564-.317z"/></svg>
+          </div>
+          <h4 class="text-xl font-bold text-slate-900 mb-2">📣 Culture, Change Management & Listening Sessions</h4>
+          <p class="text-xs text-slate-500 font-bold uppercase tracking-wider mb-3">The Action: Strategy Synthesis</p>
+          <p class="text-sm text-slate-600 leading-relaxed">
+            Collaborated with the core Associate Listening team to design communication frameworks stemming from Associate Engagement Survey (AES) data. Designed the creative architecture for Email Flyer Frameworks, Quarterly Templates, Pro Tip Cards, and Manager Spotlights. Co-hosted four grassroots cultural alignment sessions for Level G Management cohorts, data-mining qualitative notes into executive PowerPoint decks.
+          </p>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <!-- ========================================== -->
+  <!-- DYNAMIC MODAL BOX FOR CONTACT INFO         -->
+  <!-- ========================================== -->
+  <div id="contact-modal" class="fixed inset-0 bg-slate-900/60 backdrop-blur-sm z-[100] hidden items-center justify-center p-4 transition-all">
+    <div class="bg-white rounded-3xl max-w-sm w-full p-6 shadow-2xl border border-slate-200 transform scale-100 transition-transform">
+      <div class="flex justify-between items-start mb-4">
+        <h4 class="text-lg font-bold text-slate-900">Direct Contact Hub</h4>
+        <button onclick="toggleContactModal(false)" class="text-slate-400 hover:text-slate-600 p-1 rounded-lg">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l18 18"/></svg>
+        </button>
+      </div>
+      <div class="space-y-4">
+        <div class="bg-slate-50 p-3.5 rounded-xl border border-slate-100">
+          <span class="text-[10px] uppercase font-bold text-slate-400 tracking-wider block mb-0.5">Email Address</span>
+          <a href="mailto:remya1826@gmail.com" class="text-sm font-bold text-blue-600 hover:underline">remya1826@gmail.com</a>
+        </div>
+        <div class="bg-slate-50 p-3.5 rounded-xl border border-slate-100">
+          <span class="text-[10px] uppercase font-bold text-slate-400 tracking-wider block mb-0.5">Mobile Contact</span>
+          <a href="tel:9449483200" class="text-sm font-bold text-slate-800 hover:text-blue-600">9449483200</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ========================================== -->
+  <!-- REUSABLE FOOTER SYSTEM                     -->
+  <!-- ========================================== -->
+  <footer class="border-t border-slate-200 bg-white py-12 text-center text-xs text-slate-400 w-full block">
+    <div class="max-w-6xl mx-auto px-6 flex flex-col sm:flex-row justify-between items-center gap-6 w-full">
+      <p>© 2026 Remya M A. All Portfolio Blueprint Rights Reserved.</p>
+      <div class="flex gap-6 font-bold text-slate-600">
+        <a href="https://www.linkedin.com/in/remya-ayyappannair-9647a766/" target="_blank" class="hover:text-blue-600 transition-colors">LinkedIn Profile</a>
+        <button onclick="toggleContactModal(true)" class="hover:text-blue-600 transition-colors">Contact Hub</button>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ========================================== -->
+  <!-- CONTROL ENGINE SCRIPTS                     -->
+  <!-- ========================================== -->
+  <script>
+    function switchTab(tabId) {
+      document.getElementById('view-home').classList.add('hidden-view');
+      document.getElementById('view-work').classList.add('hidden-view');
+      document.getElementById('view-ai').classList.add('hidden-view');
+      
+      document.getElementById('nav-home').classList.remove('active-nav');
+      document.getElementById('nav-work').classList.remove('active-nav');
+      document.getElementById('nav-ai').classList.remove('active-nav');
+      
+      document.getElementById('view-' + tabId).classList.remove('hidden-view');
+      document.getElementById('nav-' + tabId).classList.add('active-nav');
+      
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    function toggleContactModal(show) {
+      const modal = document.getElementById('contact-modal');
+      if (show) {
+        modal.classList.remove('hidden');
+        modal.classList.add('flex');
+      } else {
+        modal.classList.add('hidden');
+        modal.classList.remove('flex');
+      }
+    }
+  </script>
+</body>
+</html>
